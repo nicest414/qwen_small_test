@@ -61,6 +61,7 @@ def main():
                 input_ids=model_inputs.input_ids,
                 attention_mask=model_inputs.attention_mask, # 追加
                 max_new_tokens=50, # 短く応答させるため少し減らす
+                do_sample=True, # 追加: samplingを有効化
                 temperature=0.7,
                 top_p=0.9,
                 repetition_penalty=1.1,
